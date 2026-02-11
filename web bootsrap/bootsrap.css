@@ -1,0 +1,56 @@
+.main-navbar {
+  background-color: #4e342e; /* coffee brown */
+}
+
+.navbar-brand,
+.nav-link {
+  color: #f5f5dc;
+}
+
+.banner {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("coffe\ background.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.banner-content {
+  text-align: center;
+}
+
+.main-color{
+  background-color: #6f4e37; /* latte coffee */
+}
+
+.icon-service{
+  width:90px;
+  height:90px;
+  border:solid #f5f5dc 2px;
+  border-radius:50%;
+  color:#f5f5dc;
+}
+
+.hovered-card{
+  transition: transform 0.3s ease;
+}
+
+.hovered-card:hover {
+  transform: translateY(-10px);
+}
+
+.icon-service i {
+  color: #f5f5dc;
+  font-size: 40px;
+}
+.promo-hover{
+    transition: 0.3s;
+}
+.promo-hover:hover{
+    transform: scale(1.105);
+    transition: 0.3s;
+}
